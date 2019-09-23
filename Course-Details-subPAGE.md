@@ -1,0 +1,1 @@
+This page will hold the **full Page bio**, **Comments by users made about the course.** The most up-voted (liked) comments will be showed at the top. Here you will also have a **link to the conspectus page**.
