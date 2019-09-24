@@ -1,0 +1,1 @@
+Here you will be able to ask questions from the course. Every course will have its own group chat.
