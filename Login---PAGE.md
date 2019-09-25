@@ -3,4 +3,4 @@ In the login page you can login with:
 * Facebook
 * VU login???
 
-![](file:///C:/Users/manta/source/repos/StudentForYou/Vaizdus%20projektavimas/Login.png)
+![f](file:///C:/Users/manta/source/repos/StudentForYou/Vaizdus%20projektavimas/Login.png)
